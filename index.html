@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Fatma ❤️</title>
+</head>
+<head>
+    <title>For Fatma ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav-bar">
+    <a href="index.html">Home</a>
+    <a href="story.html">Our Story</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="love.html">Why I Love You</a>
+    <a href="future.html">Future</a>
+</nav>
+<hr>
+
+<div class="home-message">
+    <h1>💖 Happy Valentine’s Day, Fatma! 💖</h1>
+    <p>From Amr, with all my love ❤️</p>
+    <p>Every day with you feels magical, but today is extra special! 🌹✨</p>
+<p>📅 Since 12-12-2024 💕 Till forever </p>
+
+</div>
+
+
+<body>
+    <!-- موسيقى خلفية -->
+    <audio autoplay loop>
+        <source src="JustTheWayYouAre.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- باقي المحتوى في الموقع هنا -->
+</body>
+
+<script>
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.style.left = Math.random() * window.innerWidth + 'px';
+    heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}
+
+// Create a heart every 500ms
+setInterval(createHeart, 500);
+</script>
+
+</body>
+<body>
+    <!-- النجوم المتحركة -->
+    <script>
+        function createStar() {
+            const star = document.createElement('div');
+            star.classList.add('star');
+            star.style.left = Math.random() * window.innerWidth + 'px';
+            star.style.top = Math.random() * window.innerHeight + 'px';
+            document.body.appendChild(star);
+            setTimeout(() => star.remove(), 5000);
+        }
+        setInterval(createStar, 200);
+    </script>
+
+    <style>
+        .star {
+            position: fixed;
+            width: 5px;
+            height: 5px;
+            background-color: #fff;
+            border-radius: 50%;
+            animation: sparkle 1s ease-in-out infinite;
+        }
+
+        @keyframes sparkle {
+            0% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1.5); }
+            100% { opacity: 0; transform: scale(0.5); }
+        }
+    </style>
+
+    <!-- باقي الموقع هنا -->
+</body>
+
+</html>
